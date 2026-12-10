@@ -1,22 +1,22 @@
 import { pct } from '../lib/format';
-import { winRate } from '../lib/stats';
-import type { Game } from '../lib/types';
+import { setWinRate } from '../lib/stats';
+import type { MatchSet } from '../lib/types';
 
-/** One horizontal win-rate bar with a 50% line, or a dash with no games. */
-export function WinRateRow({ label, games }: { label: string; games: Game[] }) {
-  if (!games.length) {
+/** One horizontal set-win-rate bar with a 50% line, or a dash with no sets. */
+export function WinRateRow({ label, sets }: { label: string; sets: MatchSet[] }) {
+  if (!sets.length) {
     return (
       <div className="br">
         <span className="bn">{label}</span><span className="bt half" /><span className="bv muted">–</span>
       </div>
     );
   }
-  const p = winRate(games) ?? 0;
+  const p = setWinRate(sets) ?? 0;
   return (
-    <div className="br" data-tip={`${label}: ${pct(p)} win rate over ${games.length} game${games.length > 1 ? 's' : ''}`}>
+    <div className="br" data-tip={`${label}: ${pct(p)} set win rate over ${sets.length} set${sets.length > 1 ? 's' : ''}`}>
       <span className="bn">{label}</span>
       <span className="bt half"><i style={{ width: `${(p * 100).toFixed(1)}%` }} /></span>
-      <span className="bv">{pct(p)} <small>{games.length}</small></span>
+      <span className="bv">{pct(p)} <small>{sets.length}</small></span>
     </div>
   );
 }

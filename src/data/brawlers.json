@@ -1,0 +1,1410 @@
+{
+  "source": "https://api.brawlapi.com/v1/brawlers",
+  "syncedAt": "2026-12-10T02:28:13.129Z",
+  "brawlers": [
+    {
+      "name": "8-Bit",
+      "class": "Damage Dealer",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Cheat Cartridge",
+        "Extra Credits"
+      ],
+      "starPowers": [
+        "Boosted Booster",
+        "Plugged In"
+      ]
+    },
+    {
+      "name": "Alli",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Feed The Gators",
+        "Cold-Blooded"
+      ],
+      "starPowers": [
+        "Lizard Limbs",
+        "You Better Run You Better Take Cover"
+      ]
+    },
+    {
+      "name": "Amber",
+      "class": "Controller",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Fire Starters",
+        "Dancing Flames"
+      ],
+      "starPowers": [
+        "Wild Flames",
+        "Scorchin Siphon"
+      ]
+    },
+    {
+      "name": "Angelo",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Stinging Flight",
+        "Master Fletcher"
+      ],
+      "starPowers": [
+        "Empower",
+        "Flow"
+      ]
+    },
+    {
+      "name": "Ash",
+      "class": "Tank",
+      "rarity": "Epic",
+      "gadgets": [
+        "Chill Pill",
+        "Rotten Banana"
+      ],
+      "starPowers": [
+        "First Bash",
+        "Mad As Heck"
+      ]
+    },
+    {
+      "name": "Barley",
+      "class": "Artillery",
+      "rarity": "Rare",
+      "gadgets": [
+        "Sticky Syrup Mixer",
+        "Herbal Tonic"
+      ],
+      "starPowers": [
+        "Medical Use",
+        "Extra Noxious"
+      ]
+    },
+    {
+      "name": "Bea",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Honey Molasses",
+        "Rattled Hive"
+      ],
+      "starPowers": [
+        "Insta Beaload",
+        "Honeycomb"
+      ]
+    },
+    {
+      "name": "Belle",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Nest Egg",
+        "Reverse Polarity"
+      ],
+      "starPowers": [
+        "Positive Feedback",
+        "Grounded"
+      ]
+    },
+    {
+      "name": "Berry",
+      "class": "Support",
+      "rarity": "Epic",
+      "gadgets": [
+        "Friendship Is Great",
+        "Healthy Additives"
+      ],
+      "starPowers": [
+        "Floor Is Fine",
+        "Making A Mess"
+      ]
+    },
+    {
+      "name": "Bibi",
+      "class": "Tank",
+      "rarity": "Epic",
+      "gadgets": [
+        "Vitamin Booster",
+        "Extra Sticky"
+      ],
+      "starPowers": [
+        "Home Run",
+        "Batting Stance"
+      ]
+    },
+    {
+      "name": "Bo",
+      "class": "Controller",
+      "rarity": "Epic",
+      "gadgets": [
+        "Super Totem",
+        "Tripwire"
+      ],
+      "starPowers": [
+        "Circling Eagle",
+        "Snare A Bear"
+      ]
+    },
+    {
+      "name": "Bolt",
+      "class": "Tank",
+      "rarity": "Epic",
+      "gadgets": [
+        "Oil Change",
+        "Bouncy Ball"
+      ],
+      "starPowers": [
+        "Toss Up",
+        "Unstoppaball"
+      ]
+    },
+    {
+      "name": "Bonnie",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Sugar Rush",
+        "Crash Test"
+      ],
+      "starPowers": [
+        "Black Powder",
+        "Wisdom Tooth"
+      ]
+    },
+    {
+      "name": "Brock",
+      "class": "Marksman",
+      "rarity": "Rare",
+      "gadgets": [
+        "Rocket Laces",
+        "Rocket Fuel"
+      ],
+      "starPowers": [
+        "More Rockets",
+        "Rocket No. 4"
+      ]
+    },
+    {
+      "name": "Bull",
+      "class": "Tank",
+      "rarity": "Rare",
+      "gadgets": [
+        "T-Bone Missile",
+        "Stomper"
+      ],
+      "starPowers": [
+        "Berserker",
+        "Tough Guy"
+      ]
+    },
+    {
+      "name": "Buster",
+      "class": "Tank",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Utility Belt",
+        "Slo-Mo Replay"
+      ],
+      "starPowers": [
+        "Blockbuster",
+        "Kevlar Vest"
+      ]
+    },
+    {
+      "name": "Buzz",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Reserve Buoy",
+        "X-Ray-Shades"
+      ],
+      "starPowers": [
+        "Tougher Torpedo",
+        "Eyes Sharp"
+      ]
+    },
+    {
+      "name": "Byron",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Shot In The Arm",
+        "Booster Shots"
+      ],
+      "starPowers": [
+        "Malaise",
+        "Injection"
+      ]
+    },
+    {
+      "name": "Carl",
+      "class": "Damage Dealer",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Heat Ejector",
+        "Flying Hook"
+      ],
+      "starPowers": [
+        "Power Throw",
+        "Protective Pirouette"
+      ]
+    },
+    {
+      "name": "Charlie",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Spiders",
+        "Personal Space"
+      ],
+      "starPowers": [
+        "Digestive",
+        "Slimy"
+      ]
+    },
+    {
+      "name": "Chester",
+      "class": "Damage Dealer",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Spicy Dice",
+        "Candy Beans"
+      ],
+      "starPowers": [
+        "Single Bellomania",
+        "Sneak Peek"
+      ]
+    },
+    {
+      "name": "Chuck",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Rerouting",
+        "Ghost Train"
+      ],
+      "starPowers": [
+        "Pit Stop",
+        "Tickets Please"
+      ]
+    },
+    {
+      "name": "Clancy",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Snappy Shooting",
+        "Tactical Retreat"
+      ],
+      "starPowers": [
+        "Recon",
+        "Pumping Up"
+      ]
+    },
+    {
+      "name": "Colette",
+      "class": "Damage Dealer",
+      "rarity": "Epic",
+      "gadgets": [
+        "Na-Ah",
+        "Gotcha"
+      ],
+      "starPowers": [
+        "Push It",
+        "Mass Tax"
+      ]
+    },
+    {
+      "name": "Colt",
+      "class": "Damage Dealer",
+      "rarity": "Rare",
+      "gadgets": [
+        "Speedloader",
+        "Silver Bullet"
+      ],
+      "starPowers": [
+        "Slick Boots",
+        "Magnum Special"
+      ]
+    },
+    {
+      "name": "Cordelius",
+      "class": "Assassin",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Replanting",
+        "Poison Mushroom"
+      ],
+      "starPowers": [
+        "Comboshrooms",
+        "Mushroom Kingdom"
+      ]
+    },
+    {
+      "name": "Cosmo",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Planetary Pushback",
+        "Telescope Trap"
+      ],
+      "starPowers": [
+        "Precession",
+        "Ammo Attractor"
+      ]
+    },
+    {
+      "name": "Crow",
+      "class": "Assassin",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Instapoison",
+        "Slowing Toxin"
+      ],
+      "starPowers": [
+        "Extra Toxic",
+        "Carrion Crow"
+      ]
+    },
+    {
+      "name": "Damian",
+      "class": "Tank",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Spiritual Healing",
+        "Wall Of Sound"
+      ],
+      "starPowers": [
+        "Crowdkill",
+        "Vulgar Display Of Punch"
+      ]
+    },
+    {
+      "name": "Darryl",
+      "class": "Tank",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Recoiling Rotator",
+        "Tar Barrel"
+      ],
+      "starPowers": [
+        "Steel Hoops",
+        "Rolling Reload"
+      ]
+    },
+    {
+      "name": "Doug",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Double Sausage",
+        "Extra Mustard"
+      ],
+      "starPowers": [
+        "Fast Food",
+        "Self Service"
+      ]
+    },
+    {
+      "name": "Draco",
+      "class": "Tank",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Upper Cut",
+        "Last Stand"
+      ],
+      "starPowers": [
+        "Expose",
+        "Shredding"
+      ]
+    },
+    {
+      "name": "Dynamike",
+      "class": "Artillery",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Fidget Spinner",
+        "Satchel Charge"
+      ],
+      "starPowers": [
+        "Dyna-Jump",
+        "Demolition"
+      ]
+    },
+    {
+      "name": "Edgar",
+      "class": "Assassin",
+      "rarity": "Epic",
+      "gadgets": [
+        "Lets Fly",
+        "Hardcore"
+      ],
+      "starPowers": [
+        "Hard Landing",
+        "Fisticuffs"
+      ]
+    },
+    {
+      "name": "El Primo",
+      "class": "Tank",
+      "rarity": "Rare",
+      "gadgets": [
+        "Suplex Supplement",
+        "Asteroid Belt"
+      ],
+      "starPowers": [
+        "El Fuego",
+        "Meteor Rush"
+      ]
+    },
+    {
+      "name": "Emz",
+      "class": "Controller",
+      "rarity": "Epic",
+      "gadgets": [
+        "Friendzoner",
+        "Acid Spray"
+      ],
+      "starPowers": [
+        "Bad Karma",
+        "Hype"
+      ]
+    },
+    {
+      "name": "Eve",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Gotta Go",
+        "Motherly Love"
+      ],
+      "starPowers": [
+        "Unnatural Order",
+        "Happy Surprise"
+      ]
+    },
+    {
+      "name": "Fang",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Corn-Fu",
+        "Roundhouse Kick"
+      ],
+      "starPowers": [
+        "Fresh Kicks",
+        "Divine Soles"
+      ]
+    },
+    {
+      "name": "Finx",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Back To The Finxture",
+        "No Escape"
+      ],
+      "starPowers": [
+        "Hieroglyph Halt",
+        "Primer"
+      ]
+    },
+    {
+      "name": "Frank",
+      "class": "Tank",
+      "rarity": "Epic",
+      "gadgets": [
+        "Active Noise Canceling",
+        "Irresistible Attraction"
+      ],
+      "starPowers": [
+        "Power Grab",
+        "Sponge"
+      ]
+    },
+    {
+      "name": "Gale",
+      "class": "Controller",
+      "rarity": "Epic",
+      "gadgets": [
+        "Spring Ejector",
+        "Twister"
+      ],
+      "starPowers": [
+        "Blustery Blow",
+        "Freezing Snow"
+      ]
+    },
+    {
+      "name": "Gene",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Lamp Blowout",
+        "Vengeful Spirits"
+      ],
+      "starPowers": [
+        "Magic Puffs",
+        "Spirit Slap"
+      ]
+    },
+    {
+      "name": "Gigi",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Longer Strings",
+        "Disappearing Act"
+      ],
+      "starPowers": [
+        "Plie Protection",
+        "A Helping Hand"
+      ]
+    },
+    {
+      "name": "Glowy",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Slippery Savior",
+        "More Lumens"
+      ],
+      "starPowers": [
+        "Biotic Ecosystem",
+        "Parasitism"
+      ]
+    },
+    {
+      "name": "Gray",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Walking Cane",
+        "Grand Piano"
+      ],
+      "starPowers": [
+        "Fake Injury",
+        "New Perspective"
+      ]
+    },
+    {
+      "name": "Griff",
+      "class": "Controller",
+      "rarity": "Epic",
+      "gadgets": [
+        "Piggy Bank",
+        "Coin Shower"
+      ],
+      "starPowers": [
+        "Keep The Change",
+        "Business Resilience"
+      ]
+    },
+    {
+      "name": "Grom",
+      "class": "Artillery",
+      "rarity": "Epic",
+      "gadgets": [
+        "Watchtower",
+        "Radio Check"
+      ],
+      "starPowers": [
+        "Foot Patrol",
+        "X-Factor"
+      ]
+    },
+    {
+      "name": "Gus",
+      "class": "Support",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Kooky Popper",
+        "Knockback Spirit"
+      ],
+      "starPowers": [
+        "Health Bonanza",
+        "Spirit Animal"
+      ]
+    },
+    {
+      "name": "Hank",
+      "class": "Tank",
+      "rarity": "Epic",
+      "gadgets": [
+        "Water Balloons",
+        "Barricade"
+      ],
+      "starPowers": [
+        "Its Gonna Blow",
+        "Take Cover"
+      ]
+    },
+    {
+      "name": "Jacky",
+      "class": "Tank",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Pneumatic Booster",
+        "Rebuild"
+      ],
+      "starPowers": [
+        "Counter Crush",
+        "Hardy Hard Hat"
+      ]
+    },
+    {
+      "name": "Jae-Yong",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Weekend Warrior",
+        "Time For A Slow Song"
+      ],
+      "starPowers": [
+        "The Crowd Goes Mild",
+        "Extra High Note"
+      ]
+    },
+    {
+      "name": "Janet",
+      "class": "Marksman",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Drop The Bass",
+        "Backstage Pass"
+      ],
+      "starPowers": [
+        "Stage View",
+        "Vocal Warm Up"
+      ]
+    },
+    {
+      "name": "Jessie",
+      "class": "Controller",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Spark Plug",
+        "Recoil Spring"
+      ],
+      "starPowers": [
+        "Energize",
+        "Shocky"
+      ]
+    },
+    {
+      "name": "Juju",
+      "class": "Artillery",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Voodoo Chile",
+        "Elementalist"
+      ],
+      "starPowers": [
+        "Guarded Gris-Gris",
+        "Numbing Needles"
+      ]
+    },
+    {
+      "name": "Kaze",
+      "class": "Assassin",
+      "rarity": "Ultra Legendary",
+      "gadgets": [
+        "Gracious Host",
+        "Hensojutsu"
+      ],
+      "starPowers": [
+        "Advanced Techniques",
+        "Gratuity Included"
+      ]
+    },
+    {
+      "name": "Kenji",
+      "class": "Assassin",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Dashi Dash",
+        "Hosomaki Healing"
+      ],
+      "starPowers": [
+        "Studied The Blade",
+        "Nigiri Nemesis"
+      ]
+    },
+    {
+      "name": "Kit",
+      "class": "Support",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Cardboard Box",
+        "Cheeseburger"
+      ],
+      "starPowers": [
+        "Power Hungry",
+        "Overly Attached"
+      ]
+    },
+    {
+      "name": "Larry & Lawrie",
+      "class": "Artillery",
+      "rarity": "Epic",
+      "gadgets": [
+        "Order Swap",
+        "Order Fall Back"
+      ],
+      "starPowers": [
+        "Protocol Protect",
+        "Protocol Assist"
+      ]
+    },
+    {
+      "name": "Leon",
+      "class": "Assassin",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Clone Projector",
+        "Lollipop Drop"
+      ],
+      "starPowers": [
+        "Smoke Trails",
+        "Invisiheal"
+      ]
+    },
+    {
+      "name": "Lily",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Vanish",
+        "Repot"
+      ],
+      "starPowers": [
+        "Spiky",
+        "Vigilance"
+      ]
+    },
+    {
+      "name": "Lola",
+      "class": "Damage Dealer",
+      "rarity": "Epic",
+      "gadgets": [
+        "Freeze Frame",
+        "Stunt Double"
+      ],
+      "starPowers": [
+        "Improvise",
+        "Sealed With A Kiss"
+      ]
+    },
+    {
+      "name": "Lou",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Ice Block",
+        "Cryo Syrup"
+      ],
+      "starPowers": [
+        "Supercool",
+        "Hypothermia"
+      ]
+    },
+    {
+      "name": "Lumi",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Hit The Lights",
+        "Grim And Frostbitten"
+      ],
+      "starPowers": [
+        "42% Burnt",
+        "Half-Time"
+      ]
+    },
+    {
+      "name": "Maisie",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Disengage",
+        "Finish Them"
+      ],
+      "starPowers": [
+        "Pinpoint Precision",
+        "Tremors"
+      ]
+    },
+    {
+      "name": "Mandy",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Caramelize",
+        "Cookie Crumbs"
+      ],
+      "starPowers": [
+        "In My Sights",
+        "Hard Candy"
+      ]
+    },
+    {
+      "name": "Max",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Phase Shifter",
+        "Sneaky Sneakers"
+      ],
+      "starPowers": [
+        "Super Charged",
+        "Run N Gun"
+      ]
+    },
+    {
+      "name": "Meeple",
+      "class": "Controller",
+      "rarity": "Epic",
+      "gadgets": [
+        "Mansions Of Meeple",
+        "Ragequit"
+      ],
+      "starPowers": [
+        "Do Not Pass Go",
+        "Rule Bending"
+      ]
+    },
+    {
+      "name": "Meg",
+      "class": "Tank",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Jolting Volts",
+        "Repurpose"
+      ],
+      "starPowers": [
+        "Force Field",
+        "Heavy Metal"
+      ]
+    },
+    {
+      "name": "Melodie",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Perfect Pitch",
+        "Interlude"
+      ],
+      "starPowers": [
+        "Fast Beats",
+        "Extended Mix"
+      ]
+    },
+    {
+      "name": "Mico",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Clipping Scream",
+        "Presto"
+      ],
+      "starPowers": [
+        "Monkey Business",
+        "Record Smash"
+      ]
+    },
+    {
+      "name": "Mina",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Windmill",
+        "Capo-What?"
+      ],
+      "starPowers": [
+        "Zum Zum Zum",
+        "Blown Away"
+      ]
+    },
+    {
+      "name": "Moe",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Dodgy Digging",
+        "Rat Race"
+      ],
+      "starPowers": [
+        "Skipping Stones",
+        "Speeding Ticket"
+      ]
+    },
+    {
+      "name": "Mortis",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Combo Spinner",
+        "Creature Of The Night"
+      ],
+      "starPowers": [
+        "Creepy Harvest",
+        "Coiled Snake"
+      ]
+    },
+    {
+      "name": "Mr. P",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Service Bell",
+        "Porter Reinforcements"
+      ],
+      "starPowers": [
+        "Handle With Care",
+        "Revolving Door"
+      ]
+    },
+    {
+      "name": "Najia",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Poison Puddles",
+        "Najia Jar"
+      ],
+      "starPowers": [
+        "Poisonous Protector",
+        "Venomous"
+      ]
+    },
+    {
+      "name": "Nani",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Warpin Time",
+        "Return To Sender"
+      ],
+      "starPowers": [
+        "Autofocus",
+        "Tempered Steel"
+      ]
+    },
+    {
+      "name": "Nita",
+      "class": "Damage Dealer",
+      "rarity": "Rare",
+      "gadgets": [
+        "Bear Paws",
+        "Faux Fur"
+      ],
+      "starPowers": [
+        "Bear With Me",
+        "Hyper Bear"
+      ]
+    },
+    {
+      "name": "Nori",
+      "class": "Assassin",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Sushi Snack",
+        "Gonna Need A Bigger Net"
+      ],
+      "starPowers": [
+        "Big Haul",
+        "His Mothers Son"
+      ]
+    },
+    {
+      "name": "Ollie",
+      "class": "Tank",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Regulate",
+        "All Eyez On Me"
+      ],
+      "starPowers": [
+        "Kick Push",
+        "Renegade"
+      ]
+    },
+    {
+      "name": "Otis",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Dormant Star",
+        "Phat Splatter"
+      ],
+      "starPowers": [
+        "Stencil Glue",
+        "Ink Refills"
+      ]
+    },
+    {
+      "name": "Pam",
+      "class": "Support",
+      "rarity": "Epic",
+      "gadgets": [
+        "Pulse Modulator",
+        "Scrapsucker"
+      ],
+      "starPowers": [
+        "Mamas Hug",
+        "Mamas Squeeze"
+      ]
+    },
+    {
+      "name": "Pearl",
+      "class": "Damage Dealer",
+      "rarity": "Epic",
+      "gadgets": [
+        "Overcooked",
+        "Made With Love"
+      ],
+      "starPowers": [
+        "Heat Retention",
+        "Heat Shield"
+      ]
+    },
+    {
+      "name": "Penny",
+      "class": "Controller",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Salty Barrel",
+        "Trusty Spyglass"
+      ],
+      "starPowers": [
+        "Heavy Coffers",
+        "Master Blaster"
+      ]
+    },
+    {
+      "name": "Pierce",
+      "class": "Marksman",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Bottomless Mags",
+        "You Only Brawl Twice"
+      ],
+      "starPowers": [
+        "Mission Swimpossible",
+        "Slip N Snipe"
+      ]
+    },
+    {
+      "name": "Piper",
+      "class": "Marksman",
+      "rarity": "Epic",
+      "gadgets": [
+        "Auto Aimer",
+        "Homemade Recipe"
+      ],
+      "starPowers": [
+        "Ambush",
+        "Snappy Sniping"
+      ]
+    },
+    {
+      "name": "Poco",
+      "class": "Support",
+      "rarity": "Rare",
+      "gadgets": [
+        "Tuning Fork",
+        "Protective Tunes"
+      ],
+      "starPowers": [
+        "Da Capo",
+        "Screeching Solo"
+      ]
+    },
+    {
+      "name": "R-T",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Out Of Line",
+        "Hacks"
+      ],
+      "starPowers": [
+        "Quick Maths",
+        "Recording"
+      ]
+    },
+    {
+      "name": "Rico",
+      "class": "Damage Dealer",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Multiball Launcher",
+        "Multiball"
+      ],
+      "starPowers": [
+        "Super Bouncy",
+        "Robo Retreat"
+      ]
+    },
+    {
+      "name": "Rosa",
+      "class": "Tank",
+      "rarity": "Rare",
+      "gadgets": [
+        "Grow Light",
+        "Unfriendly Bushes"
+      ],
+      "starPowers": [
+        "Plant Life",
+        "Thorny Gloves"
+      ]
+    },
+    {
+      "name": "Ruffs",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Take Cover",
+        "Air Support"
+      ],
+      "starPowers": [
+        "Air Superiority",
+        "Field Promotion"
+      ]
+    },
+    {
+      "name": "Sam",
+      "class": "Assassin",
+      "rarity": "Epic",
+      "gadgets": [
+        "Magnetic Field",
+        "Pulse Repellent"
+      ],
+      "starPowers": [
+        "Hearty Recovery",
+        "Remote Recharge"
+      ]
+    },
+    {
+      "name": "Sandy",
+      "class": "Controller",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Sleep Stimulator",
+        "Sweet Dreams"
+      ],
+      "starPowers": [
+        "Rude Sands",
+        "Healing Winds"
+      ]
+    },
+    {
+      "name": "Shade",
+      "class": "Assassin",
+      "rarity": "Epic",
+      "gadgets": [
+        "Longarms",
+        "Jump Scare"
+      ],
+      "starPowers": [
+        "Spooky Speedster",
+        "Hardened Hoodie"
+      ]
+    },
+    {
+      "name": "Shelly",
+      "class": "Damage Dealer",
+      "rarity": "Common",
+      "gadgets": [
+        "Fast Forward",
+        "Clay Pigeons"
+      ],
+      "starPowers": [
+        "Shell Shock",
+        "Band-Aid"
+      ]
+    },
+    {
+      "name": "Sirius",
+      "class": "Controller",
+      "rarity": "Ultra Legendary",
+      "gadgets": [
+        "A Starr Is Born",
+        "Master Of Shadows"
+      ],
+      "starPowers": [
+        "Dusk Runners",
+        "The Darkest Starr"
+      ]
+    },
+    {
+      "name": "Spike",
+      "class": "Damage Dealer",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Popping Pincushion",
+        "Life Plant"
+      ],
+      "starPowers": [
+        "Fertilize",
+        "Curveball"
+      ]
+    },
+    {
+      "name": "Sprout",
+      "class": "Artillery",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Garden Mulcher",
+        "Transplant"
+      ],
+      "starPowers": [
+        "Overgrowth",
+        "Photosynthesis"
+      ]
+    },
+    {
+      "name": "Squeak",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Windup",
+        "Residue"
+      ],
+      "starPowers": [
+        "Chain Reaction",
+        "Super Sticky"
+      ]
+    },
+    {
+      "name": "Starr Nova",
+      "class": "Assassin",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Floaty Time",
+        "Shining Starr Of Friendship And Justice"
+      ],
+      "starPowers": [
+        "Power Level Maximum",
+        "Mystical Starr Technique"
+      ]
+    },
+    {
+      "name": "Stu",
+      "class": "Assassin",
+      "rarity": "Epic",
+      "gadgets": [
+        "Speed Zone",
+        "Breakthrough"
+      ],
+      "starPowers": [
+        "Zero Drag",
+        "Gaso-Heal"
+      ]
+    },
+    {
+      "name": "Surge",
+      "class": "Damage Dealer",
+      "rarity": "Legendary",
+      "gadgets": [
+        "Power Surge",
+        "Power Shield"
+      ],
+      "starPowers": [
+        "To The Max",
+        "Serve Ice Cold"
+      ]
+    },
+    {
+      "name": "Tara",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Psychic Enhancer",
+        "Support From Beyond"
+      ],
+      "starPowers": [
+        "Black Portal",
+        "Healing Shade"
+      ]
+    },
+    {
+      "name": "Tick",
+      "class": "Artillery",
+      "rarity": "Super Rare",
+      "gadgets": [
+        "Mine Mania",
+        "Last Hurrah"
+      ],
+      "starPowers": [
+        "Well Oiled",
+        "Automa-Tick Reload"
+      ]
+    },
+    {
+      "name": "Trunk",
+      "class": "Tank",
+      "rarity": "Epic",
+      "gadgets": [
+        "For The Queen",
+        "Worker Ants"
+      ],
+      "starPowers": [
+        "New Insect Overlords",
+        "Colony Scouts"
+      ]
+    },
+    {
+      "name": "Vince",
+      "class": "Damage Dealer",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Hot Coffee",
+        "Metamothosis"
+      ],
+      "starPowers": [
+        "Come To Papa",
+        "Bug Bandage"
+      ]
+    },
+    {
+      "name": "Wendy",
+      "class": "Support",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Wind-Powered",
+        "Green Grenade"
+      ],
+      "starPowers": [
+        "Slowing Shield",
+        "Solar Shield"
+      ]
+    },
+    {
+      "name": "Willow",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Spellbound",
+        "Dive"
+      ],
+      "starPowers": [
+        "Love Is Blind",
+        "Obsession"
+      ]
+    },
+    {
+      "name": "Ziggy",
+      "class": "Controller",
+      "rarity": "Mythic",
+      "gadgets": [
+        "Electric Shuffle",
+        "Now You See Me..."
+      ],
+      "starPowers": [
+        "Thunderstruck",
+        "The Great Ziggini"
+      ]
+    }
+  ]
+}

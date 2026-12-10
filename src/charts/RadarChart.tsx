@@ -2,7 +2,7 @@ import { Radar } from 'react-chartjs-2';
 import './setup';
 import { THEME } from '../lib/theme';
 
-/** One brawler's per-game stats against the average across every brawler in view (100 = average). */
+/** One brawler's per-round stats against the average across every brawler in view (100 = average). */
 export function RadarChart({ brawler, labels, values }: { brawler: string; labels: string[]; values: number[] }) {
   return (
     <Radar

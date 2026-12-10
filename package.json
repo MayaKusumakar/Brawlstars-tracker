@@ -1,14 +1,16 @@
 {
   "name": "ranked-duo-tracker",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b",
     "lint": "oxlint src",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "sync:brawlers": "node scripts/sync-brawlers.mjs",
+    "test": "vitest run"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.1",
@@ -26,7 +28,11 @@
     "@vitejs/plugin-react": "^6.3.0",
     "oxlint": "^1.94.0",
     "typescript": "~7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
-  "description": "Brawl Stars Ranked tracker for two players: React + Vite + Supabase."
+  "description": "Brawl Stars Ranked tracker for two players: React + Vite + Supabase.",
+  "engines": {
+    "node": ">=20.19.0"
+  }
 }

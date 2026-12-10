@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export const VIEWS = ['log', 'picks', 'stats', 'history', 'setup'] as const;
+export const VIEWS = ['log', 'draft', 'profiles', 'duo', 'coach', 'stats', 'history', 'setup'] as const;
 export type View = (typeof VIEWS)[number];
 
 const read = (): View => {
@@ -8,7 +8,7 @@ const read = (): View => {
   return (VIEWS as readonly string[]).includes(v) ? (v as View) : 'log';
 };
 
-/** The current tab, kept in the URL hash (#log, #picks, ...). */
+/** The current tab, kept in the URL hash (#log, #draft, ...). */
 export function useHashRoute(): [View, (v: View) => void] {
   const [view, setView] = useState<View>(read);
   useEffect(() => {

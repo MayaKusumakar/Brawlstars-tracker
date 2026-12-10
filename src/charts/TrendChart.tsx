@@ -1,28 +1,28 @@
-import { Line } from 'react-chartjs-2';
+import { Line as LineChart } from 'react-chartjs-2';
 import './setup';
 import { DAY_MS } from '../lib/constants';
 import { fmtDateTime, fmtDay } from '../lib/format';
-import { winRate } from '../lib/stats';
+import { setWinRate, type Line } from '../lib/stats';
 import { THEME } from '../lib/theme';
-import type { Game, Player } from '../lib/types';
+import type { Player } from '../lib/types';
 
-interface Point { x: number; y: number; g: Game; n?: number }
+interface Point { x: number; y: number; l: Line; n?: number }
 
-/** Rolling 10-game win rate (or typed-in Elo) over time, one line per player. */
-export function TrendChart({ games, players, names, kind }: {
-  games: Game[];
+/** Rolling 10-set win rate (or typed-in Elo) over time, one line per player. */
+export function TrendChart({ lines, players, names, kind }: {
+  lines: Line[];
   players: Player[];
   names: Record<Player, string>;
   kind: 'wr' | 'elo';
 }) {
   const datasets = players
     .map(p => {
-      const list = games.filter(g => g.player === p);
+      const list = lines.filter(l => l.player === p);
       const data: Point[] = kind === 'elo'
-        ? list.filter(g => g.elo != null).map(g => ({ x: g.playedAt, y: g.elo as number, g }))
-        : list.map((g, i) => {
-            const window = list.slice(Math.max(0, i - 9), i + 1);
-            return { x: g.playedAt, y: Math.round((winRate(window) ?? 0) * 100), g, n: window.length };
+        ? list.filter(l => l.perf?.eloAfter != null).map(l => ({ x: l.set.playedAt, y: l.perf!.eloAfter!, l }))
+        : list.map((l, i) => {
+            const window = list.slice(Math.max(0, i - 9), i + 1).map(x => x.set);
+            return { x: l.set.playedAt, y: Math.round((setWinRate(window) ?? 0) * 100), l, n: window.length };
           });
       return {
         label: names[p], data,
@@ -35,17 +35,17 @@ export function TrendChart({ games, players, names, kind }: {
     .filter(d => d.data.length);
 
   if (!datasets.length) {
-    return <div className="empty">{kind === 'elo' ? 'Add your Elo after a game (under “Elo, time and notes”) to see this line.' : 'Log a few games to see the trend.'}</div>;
+    return <div className="empty">{kind === 'elo' ? 'Add “Elo after the set” to your stats to see this line.' : 'Log a few sets to see the trend.'}</div>;
   }
 
-  // Give the time axis at least a day of width, so one game doesn't stretch it across months.
+  // Give the time axis at least a day of width, so one set doesn't stretch it across months.
   const xs = datasets.flatMap(d => d.data.map(pt => pt.x));
   const lo = Math.min(...xs), hi = Math.max(...xs);
   const pad = hi - lo < DAY_MS ? DAY_MS / 2 : 0;
 
   return (
-    <Line
-      aria-label="Line chart of win rate over time"
+    <LineChart
+      aria-label={kind === 'elo' ? 'Line chart of Elo over time' : 'Line chart of set win rate over time'}
       data={{ datasets }}
       options={{
         responsive: true, maintainAspectRatio: false, animation: { duration: 350 },
@@ -65,11 +65,11 @@ export function TrendChart({ games, players, names, kind }: {
               title: items => fmtDateTime((items[0].raw as Point).x),
               label: item => {
                 const pt = item.raw as Point;
-                return `${item.dataset.label}: ${kind === 'elo' ? `${pt.y} Elo` : `${pt.y}% over last ${pt.n}`}`;
+                return `${item.dataset.label}: ${kind === 'elo' ? `${pt.y} Elo` : `${pt.y}% over last ${pt.n} sets`}`;
               },
               afterLabel: item => {
-                const g = (item.raw as Point).g;
-                return `${g.brawler} on ${g.map}: ${g.result}`;
+                const l = (item.raw as Point).l;
+                return `${l.brawler} on ${l.set.map}: ${l.set.result} (${l.set.rounds.join(' ')})`;
               },
             },
           },
